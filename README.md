@@ -75,6 +75,29 @@ Provides functionality to manage disaster-related information, including:
 - Delete disaster records.
 - Retrieve disaster data for visualization.
 
+### Dynamic Data Entry Form
+
+GeoRescue provides a dynamic data entry interface that allows administrators to manage different categories of disaster-related information through a centralized form.
+
+Instead of accessing separate input interfaces for every data category, administrators can select the desired data type from a dropdown menu.
+
+**Available Data Categories:**
+- Disaster (Bencana)
+- Evacuation Posts (Posko)
+- Vital Facilities (Fasilitas Vital)
+- Logistics Distribution (Distribusi Logistik)
+
+**Form Capabilities:**
+- Dynamic data category selection.
+- Category-based data input.
+- Regional selection through district and village fields.
+- Disaster vulnerability level selection.
+- Status management.
+- Geographic coordinate input (longitude and latitude).
+- Map-based location visualization.
+
+This feature provides a more centralized approach to managing different types of disaster-related information within the administration interface.
+
 ### 4. Evacuation Post Management
 
 Supports the management of evacuation post information.
