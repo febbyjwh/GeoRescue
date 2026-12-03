@@ -19,27 +19,32 @@ The application integrates disaster data management with an interactive mapping 
 
 GeoRescue is designed to provide easier access to disaster management information through a centralized and location-based platform.
 
+
 ## Application Preview
 
-### User Navigation & Interactive Map
+### 1. Admin Dashboard
 
-![GeoRescue User Navigation](screenshots/user-navigation.png)
+The GeoRescue dashboard provides an overview of disaster management information, displaying key statistics and visual summaries to help administrators monitor disaster-related data and application activities.
 
-The navigation interface provides an interactive map with location-based information, nearby resources, and layer filtering.
+![GeoRescue Admin Dashboard](image/dashboard%20admin.png)
 
-### Location-Based Navigation
+### 2. Dynamic Data Entry Form
 
-![GeoRescue Location Navigation](screenshots/location-navigation.png)
+GeoRescue features a centralized dynamic data entry form that allows administrators to select different data categories, including disasters, evacuation posts, vital facilities, and logistics distribution. The form provides relevant input fields based on the selected category, along with geographic location information.
 
-Users can determine their location automatically through browser geolocation permission or select a location manually.
+![GeoRescue Dynamic Data Entry Form](image/Dynamic%20Data%20Entry%20Form.png)
 
-### Dashboard
+### 3. User Navigation & Interactive Map
 
-![GeoRescue Dashboard](screenshots/dashboard.png)
+The user navigation interface provides an interactive map that visualizes disaster-related locations, including evacuation posts, vital facilities, logistics distribution points, and disaster locations. Users can filter map layers and explore available resources around their selected location.
 
-*Replace these preview images with actual application screenshots.*
+![GeoRescue User Navigation](image/user%20maps.png)
 
----
+### 4. Automatic & Manual User Location
+
+GeoRescue supports two methods of determining user location. Users can automatically detect their current position by granting browser geolocation permission or manually select a location on the map. The system uses the selected coordinates to identify nearby disaster management resources and display their distances.
+
+![GeoRescue User Location](image/user%20location.png)
 
 ## Key Features
 
