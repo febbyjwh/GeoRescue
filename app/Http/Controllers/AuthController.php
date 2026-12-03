@@ -50,7 +50,6 @@ class AuthController extends Controller
             ->with('success', 'Selamat datang, ' . $user->name . '!');
     }
 
-
     /**
      * Logout user
      */

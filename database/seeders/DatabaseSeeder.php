@@ -29,6 +29,6 @@ class DatabaseSeeder extends Seeder
         $this->call(PoskoSeeder::class);
         $this->call(LogistikSeeder::class);
         $this->call(FasilitasVitalSeeder::class);
-        // $this->call(UserSeeder::class);
+        $this->call(UserSeeder::class);
     }
 }
