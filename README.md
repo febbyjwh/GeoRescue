@@ -142,7 +142,7 @@ Includes authentication functionality to support controlled access to applicatio
 
 GeoRescue uses a Laravel-based full-stack architecture.
 
-- **Frontend:** Blade templates, CSS, and JavaScript.
+- **Frontend:** Tailwind templates, CSS, and JavaScript.
 - **Backend:** Laravel controllers, routes, and application logic.
 - **Database:** MySQL for storing application data.
 - **Mapping:** Leaflet.js integrated with OpenStreetMap.
