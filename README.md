@@ -1,59 +1,337 @@
-<p align="center"><a href="https://laravel.com" target="_blank"><img src="https://raw.githubusercontent.com/laravel/art/master/logo-lockup/5%20SVG/2%20CMYK/1%20Full%20Color/laravel-logolockup-cmyk-red.svg" width="400" alt="Laravel Logo"></a></p>
+# GeoRescue
+### Disaster Management Information System
 
 <p align="center">
-<a href="https://github.com/laravel/framework/actions"><img src="https://github.com/laravel/framework/workflows/tests/badge.svg" alt="Build Status"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/dt/laravel/framework" alt="Total Downloads"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/v/laravel/framework" alt="Latest Stable Version"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/l/laravel/framework" alt="License"></a>
+  <strong>Interactive Mapping & Location-Based Disaster Management Platform</strong>
 </p>
 
-## About Laravel
+<p align="center">
+  A web-based disaster management information system designed to support the management, monitoring, and visualization of disaster-related information through an interactive map.
+</p>
 
-Laravel is a web application framework with expressive, elegant syntax. We believe development must be an enjoyable and creative experience to be truly fulfilling. Laravel takes the pain out of development by easing common tasks used in many web projects, such as:
+---
 
-- [Simple, fast routing engine](https://laravel.com/docs/routing).
-- [Powerful dependency injection container](https://laravel.com/docs/container).
-- Multiple back-ends for [session](https://laravel.com/docs/session) and [cache](https://laravel.com/docs/cache) storage.
-- Expressive, intuitive [database ORM](https://laravel.com/docs/eloquent).
-- Database agnostic [schema migrations](https://laravel.com/docs/migrations).
-- [Robust background job processing](https://laravel.com/docs/queues).
-- [Real-time event broadcasting](https://laravel.com/docs/broadcasting).
+## Overview
 
-Laravel is accessible, powerful, and provides tools required for large, robust applications.
+**GeoRescue** is a web-based Disaster Management Information System developed to support the management of disaster-related information, evacuation resources, and logistics distribution.
 
-## Learning Laravel
+The application integrates disaster data management with an interactive mapping system, allowing users to explore nearby evacuation posts, vital facilities, logistics locations, and disaster information based on their current or manually selected location.
 
-Laravel has the most extensive and thorough [documentation](https://laravel.com/docs) and video tutorial library of all modern web application frameworks, making it a breeze to get started with the framework. You can also check out [Laravel Learn](https://laravel.com/learn), where you will be guided through building a modern Laravel application.
+GeoRescue is designed to provide easier access to disaster management information through a centralized and location-based platform.
 
-If you don't feel like reading, [Laracasts](https://laracasts.com) can help. Laracasts contains thousands of video tutorials on a range of topics including Laravel, modern PHP, unit testing, and JavaScript. Boost your skills by digging into our comprehensive video library.
+## Application Preview
 
-## Laravel Sponsors
+### User Navigation & Interactive Map
 
-We would like to extend our thanks to the following sponsors for funding Laravel development. If you are interested in becoming a sponsor, please visit the [Laravel Partners program](https://partners.laravel.com).
+![GeoRescue User Navigation](screenshots/user-navigation.png)
 
-### Premium Partners
+The navigation interface provides an interactive map with location-based information, nearby resources, and layer filtering.
 
-- **[Vehikl](https://vehikl.com)**
-- **[Tighten Co.](https://tighten.co)**
-- **[Kirschbaum Development Group](https://kirschbaumdevelopment.com)**
-- **[64 Robots](https://64robots.com)**
-- **[Curotec](https://www.curotec.com/services/technologies/laravel)**
-- **[DevSquad](https://devsquad.com/hire-laravel-developers)**
-- **[Redberry](https://redberry.international/laravel-development)**
-- **[Active Logic](https://activelogic.com)**
+### Location-Based Navigation
 
-## Contributing
+![GeoRescue Location Navigation](screenshots/location-navigation.png)
 
-Thank you for considering contributing to the Laravel framework! The contribution guide can be found in the [Laravel documentation](https://laravel.com/docs/contributions).
+Users can determine their location automatically through browser geolocation permission or select a location manually.
 
-## Code of Conduct
+### Dashboard
 
-In order to ensure that the Laravel community is welcoming to all, please review and abide by the [Code of Conduct](https://laravel.com/docs/contributions#code-of-conduct).
+![GeoRescue Dashboard](screenshots/dashboard.png)
 
-## Security Vulnerabilities
+*Replace these preview images with actual application screenshots.*
 
-If you discover a security vulnerability within Laravel, please send an e-mail to Taylor Otwell via [taylor@laravel.com](mailto:taylor@laravel.com). All security vulnerabilities will be promptly addressed.
+---
 
-## License
+## Key Features
 
-The Laravel framework is open-sourced software licensed under the [MIT license](https://opensource.org/licenses/MIT).
+### 1. User Navigation & Geolocation
+
+GeoRescue provides location-based navigation to help users discover nearby disaster management resources.
+
+- **Automatic Geolocation:** Detects the user's current position through browser location permissions.
+- **Manual Location Selection:** Allows users to manually specify their location on the map.
+- **Nearby Location Discovery:** Displays nearby evacuation posts, vital facilities, logistics warehouses, and other relevant locations.
+- **Distance Information:** Displays the distance between the user's selected position and nearby resources.
+- **Interactive Map:** Visualizes the user's position and surrounding disaster management resources.
+- **Location-Based Reference:** Uses the user's current or manually selected location as the reference point for nearby location discovery.
+
+### 2. Interactive Map & Layer Filtering
+
+The map provides several information layers that users can explore:
+
+- Evacuation Posts
+- Vital Facilities
+- Logistics Distribution
+- Disaster Locations
+
+Users can enable or explore different layers to view relevant information on the map.
+
+### 3. Disaster Data Management
+
+Provides functionality to manage disaster-related information, including:
+
+- View disaster records.
+- Add new disaster information.
+- Update existing records.
+- Delete disaster records.
+- Retrieve disaster data for visualization.
+
+### 4. Evacuation Post Management
+
+Supports the management of evacuation post information.
+
+- View evacuation post locations.
+- Add evacuation posts.
+- Update evacuation post information.
+- Delete evacuation post records.
+- Display evacuation post locations on the map.
+
+### 5. Evacuation Route Management
+
+Provides functionality for managing evacuation route information.
+
+- Add evacuation route data.
+- Update route information.
+- Delete route records.
+- Display evacuation routes through geographic data.
+
+### 6. Vital Facilities Management
+
+Manages information about important facilities that may support disaster response and emergency management.
+
+### 7. Logistics Distribution Management
+
+Supports the management of logistics distribution routes and related location information.
+
+### 8. Disaster Mitigation Information
+
+Provides access to disaster mitigation information through the application interface.
+
+### 9. Regional API
+
+Provides regional data endpoints for retrieving district and village information to support location-related features.
+
+### 10. Authentication & User Access
+
+Includes authentication functionality to support controlled access to application features.
+
+- Login
+- Logout
+- Session management
+- Password change
+
+---
+
+## Technology Stack
+
+| Technology | Purpose |
+|---|---|
+| PHP | Backend programming language |
+| Laravel | Backend framework |
+| MySQL | Relational database |
+| JavaScript | Interactive functionality |
+| Tailwind | Frontend templating |
+| CSS | User interface styling |
+| Vite | Frontend asset bundling |
+| Leaflet.js | Interactive map visualization |
+| OpenStreetMap | Map tile data |
+| Browser Geolocation API | Automatic user location detection |
+
+---
+
+## Application Architecture
+
+GeoRescue uses a Laravel-based full-stack architecture.
+
+- **Frontend:** Blade templates, CSS, and JavaScript.
+- **Backend:** Laravel controllers, routes, and application logic.
+- **Database:** MySQL for storing application data.
+- **Mapping:** Leaflet.js integrated with OpenStreetMap.
+- **Geolocation:** Browser Geolocation API for retrieving the user's location.
+
+The frontend and backend are integrated within a single Laravel application.
+
+---
+
+## Project Structure
+
+```text
+GeoRescue/
+│
+├── app/
+│   ├── Http/
+│   │   ├── Controllers/
+│   │   └── Middleware/
+│   └── Models/
+│
+├── bootstrap/
+├── config/
+├── database/
+│   ├── migrations/
+│   └── seeders/
+│
+├── public/
+├── resources/
+│   ├── css/
+│   ├── js/
+│   └── views/
+│
+├── routes/
+│   └── web.php
+│
+├── storage/
+├── tests/
+│
+├── screenshots/
+│
+├── .env.example
+├── artisan
+├── composer.json
+├── composer.lock
+├── package.json
+├── package-lock.json
+└── vite.config.js
+```
+
+---
+
+## Installation & Setup
+
+Follow these steps to run GeoRescue locally.
+
+### Prerequisites
+
+Make sure the following tools are installed:
+
+- PHP
+- Composer
+- Node.js and npm
+- MySQL
+- Git
+
+### 1. Clone Repository
+
+```bash
+git clone https://github.com/febbywj/GeoRescue.git
+```
+
+### 2. Navigate to Project Directory
+
+```bash
+cd GeoRescue
+```
+
+### 3. Install PHP Dependencies
+
+```bash
+composer install
+```
+
+### 4. Install Frontend Dependencies
+
+```bash
+npm install
+```
+
+### 5. Configure Environment
+
+Copy the example environment file:
+
+**Windows PowerShell:**
+
+```powershell
+Copy-Item .env.example .env
+```
+
+Configure your database credentials in the `.env` file:
+
+```env
+APP_NAME=GeoRescue
+APP_ENV=local
+APP_DEBUG=true
+APP_URL=http://127.0.0.1:8000
+
+DB_CONNECTION=mysql
+DB_HOST=127.0.0.1
+DB_PORT=3306
+DB_DATABASE=georescue
+DB_USERNAME=root
+DB_PASSWORD=
+```
+
+Create a MySQL database named `georescue` before running the migrations.
+
+### 6. Generate Application Key
+
+```bash
+php artisan key:generate
+```
+
+### 7. Run Database Migrations
+
+```bash
+php artisan migrate
+```
+
+If the project includes database seeders, run them using:
+
+```bash
+php artisan db:seed
+```
+
+### 8. Build Frontend Assets
+
+```bash
+npm run build
+```
+
+### 9. Start Development Server
+
+```bash
+php artisan serve
+```
+
+Open the application in your browser:
+
+```text
+http://127.0.0.1:8000
+```
+
+---
+
+## Location Permission
+
+To use automatic geolocation, users must allow location access through their browser.
+
+The browser may require a secure HTTPS connection for geolocation functionality. Localhost is also supported for local development.
+
+If location permission is denied, users can use the manual location selection feature instead.
+
+---
+
+## Project Status
+
+**Status: In Development**
+
+GeoRescue was developed as part of a collaborative academic project.
+
+The application contains several integrated disaster management and location-based navigation features. Some components may still be undergoing development and refinement.
+
+---
+
+## Future Improvements
+
+Potential improvements for future development include:
+
+- Real-time disaster information updates.
+- Improved location-based recommendations.
+- Route navigation to nearby evacuation posts.
+- Enhanced mobile responsiveness.
+- More comprehensive disaster information visualization.
+- Improved data integration and system performance.
+
+---
+
+<p align="center">
+  <strong>GeoRescue</strong><br>
+  Disaster Management Information System
+</p>
